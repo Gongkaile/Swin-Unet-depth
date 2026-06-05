@@ -1,0 +1,21 @@
+# Python
+*.pyc
+__pycache__/
+*.pth
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Claude / Cadence
+.claude/
+.cadence/
+
+# 数据与实验输出
+dataset/
+model_out/
+
+# 其他
+*.tif
+*.tiff
